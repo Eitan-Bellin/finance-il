@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "dashboard": "דשבורד",
+    "accounts": "חשבונות",
+    "transactions": "תנועות",
+    "analysis": "ניתוח",
+    "goals": "יעדים",
+    "logout": "התנתק"
+  },
+  "auth": {
+    "login": "התחבר",
+    "register": "הירשם",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "fullName": "שם מלא",
+    "welcomeBack": "ברוך השב",
+    "loginToAccount": "התחבר לחשבונך",
+    "noAccount": "אין לך חשבון?",
+    "registerNow": "הירשם עכשיו",
+    "loginError": "שגיאה בהתחברות",
+    "invalidCredentials": "אימייל או סיסמה שגויים"
+  },
+  "dashboard": {
+    "netWorth": "שווי נטו",
+    "assets": "נכסים",
+    "liabilities": "התחייבויות",
+    "monthlyIncome": "הכנסות החודש",
+    "monthlyExpenses": "הוצאות החודש",
+    "recentTransactions": "תנועות אחרונות"
+  },
+  "accounts": {
+    "title": "חשבונות",
+    "addAccount": "הוסף חשבון",
+    "syncNow": "סנכרן עכשיו",
+    "lastSync": "סינכרון אחרון",
+    "noAccounts": "אין חשבונות עדיין"
+  },
+  "goals": {
+    "title": "יעדים פיננסיים",
+    "addGoal": "הוסף יעד",
+    "progress": "התקדמות",
+    "achieved": "הושג!",
+    "noGoals": "עדיין אין יעדים"
+  },
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה"
+  }
+}

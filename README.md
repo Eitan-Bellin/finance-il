@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FinanceIL — Dashboard פיננסי אישי לישראלים
+
+מנהל את כל הכסף שלך במקום אחד: בנק, אשראי, תיק השקעות, ונכסים.
+
+## Live Demo
+_לאחר deploy ל-Vercel — עדכן כאן_
+
+## Tech Stack
+
+| שכבה | טכנולוגיה |
+|------|-----------|
+| Frontend + Backend | Next.js 14 App Router |
+| Database + Auth | Supabase (Postgres + RLS) |
+| UI | shadcn/ui v4 + Tailwind CSS |
+| אנימציות | Framer Motion |
+| גרפים | Recharts |
+| סקרייפינג | israeli-bank-scrapers |
+| הצפנה | AES-256-GCM |
+| State | Zustand |
+| Forms | React Hook Form + Zod |
+| Hosting | Vercel |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# 1. Clone
+git clone <repo-url>
+cd finance-il
+
+# 2. Install + setup
+npm run setup
+
+# 3. Fill in .env.local (see table below)
+
+# 4. Run
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+פתח [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description | איפה למצוא |
+|----------|-------------|-----------|
+| `NEXT_PUBLIC_SUPABASE_URL` | Project URL | Supabase → Settings → API |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Anon public key | Supabase → Settings → API |
+| `SUPABASE_SERVICE_ROLE_KEY` | Service role key (שרת בלבד!) | Supabase → Settings → API |
+| `CREDENTIALS_ENCRYPTION_KEY` | מפתח 32 תווים לAES-256 | צור עם: `openssl rand -hex 16` |
+| `CRON_SECRET` | סיסמה לcron job | כל מחרוזת אקראית |
 
-## Learn More
+## Setup DB
 
-To learn more about Next.js, take a look at the following resources:
+1. צור פרויקט חינמי ב-[supabase.com](https://supabase.com)
+2. פתח SQL Editor → New query
+3. הדבק את תוכן `supabase/migrations/001_initial_schema.sql` → Run
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run dev          # הרץ development server
+npm run build        # build לproduction
+npm run type-check   # בדיקת TypeScript
+npm run lint         # בדיקת ESLint
+npm run test         # הרץ tests (Vitest)
+npm run db:push      # push migrations לSupabase
+npm run db:types     # צור TypeScript types מDB
+npm run analyze      # ניתוח bundle size
+```
 
-## Deploy on Vercel
+## Architecture
+ראה [ARCHITECTURE.md](./ARCHITECTURE.md) לתיאור מלא של הארכיטקטורה.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Net Worth Tracking** — שווי נטו מאוחד עם אנימציית מונה
+- **Bank Sync** — סינכרון אוטומטי עם israeli-bank-scrapers
+- **Meitav Trade** — ייבוא CSV ידני (Handy Trader)
+- **Expense Analysis** — Pie chart + Bar chart + טבלת קטגוריות
+- **Financial Goals** — יעדים עם progress bar וconfetti בהשגה
+- **Command Palette** — Ctrl+K לניווט מהיר
+- **RTL Hebrew** — עברית מלאה + Heebo font
+- **Dark Mode** — dark/light mode מובנה
+- **Encrypted Credentials** — AES-256-GCM לפרטי בנק

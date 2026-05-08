@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "accounts": "Accounts",
+    "transactions": "Transactions",
+    "analysis": "Analysis",
+    "goals": "Goals",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "welcomeBack": "Welcome Back",
+    "loginToAccount": "Sign in to your account",
+    "noAccount": "Don't have an account?",
+    "registerNow": "Register now",
+    "loginError": "Login error",
+    "invalidCredentials": "Invalid email or password"
+  },
+  "dashboard": {
+    "netWorth": "Net Worth",
+    "assets": "Assets",
+    "liabilities": "Liabilities",
+    "monthlyIncome": "Monthly Income",
+    "monthlyExpenses": "Monthly Expenses",
+    "recentTransactions": "Recent Transactions"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "addAccount": "Add Account",
+    "syncNow": "Sync Now",
+    "lastSync": "Last Sync",
+    "noAccounts": "No accounts yet"
+  },
+  "goals": {
+    "title": "Financial Goals",
+    "addGoal": "Add Goal",
+    "progress": "Progress",
+    "achieved": "Achieved!",
+    "noGoals": "No goals yet"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}
